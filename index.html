@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0d0d">
+<title>Рома і Віка. Wrapped 2026</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="Wrapped 2026">
+
+  <section class="slide s-cover" data-t="0" data-bar="dark">
+    <div class="faces-rows" id="coverRows" aria-hidden="true"></div>
+    <div class="cover-text">
+      <h1><span class="ln"><i>Рома</i></span><span class="ln pinkish"><i>і Віка</i></span></h1>
+      <p class="cover-sub in" style="--d:.5s">Wrapped 2026</p>
+      <button class="cta in" style="--d:.8s" id="start" type="button">Почати</button>
+      <p class="hint in" style="--d:1.1s">Увімкни звук. Тап справа гортає далі, затисни, щоб зупинити</p>
+    </div>
+  </section>
+
+  <section class="slide s-total" data-t="7500" data-bar="light">
+    <div class="rings" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+    <div class="col center">
+      <p class="lead in">Цього року ви написали одне одному</p>
+      <p class="giant num" data-count="43181">0</p>
+      <p class="h2 in" style="--d:1.4s">повідомлень</p>
+      <p class="body in" style="--d:2.4s">Це 108&nbsp;113 слів. Десь як шість «Маленьких принців», тільки з «капец» і «шо робиш».</p>
+    </div>
+  </section>
+
+  <section class="slide s-who" data-t="8000" data-bar="light">
+    <div class="half k" id="whoK"><div class="half-in">
+      <p class="name in">Віка</p><p class="big num" data-count="22330">0</p>
+    </div></div>
+    <div class="half v" id="whoV"><div class="half-in">
+      <p class="name in" style="--d:.2s">Рома</p><p class="big num" data-count="20851">0</p>
+      <p class="body in" style="--d:2.4s">Майже нічия. Зате питань більше в Роми: 1&nbsp;853 проти 1&nbsp;173.</p>
+    </div></div>
+  </section>
+
+  <section class="slide s-cal" data-t="9000" data-bar="light">
+    <div class="col">
+      <h2 class="h1 in">350 днів<br>із 356</h2>
+      <div class="cal" id="cal" aria-hidden="true"></div>
+      <p class="body in" style="--d:2.2s"><strong>262 дні підряд</strong> без жодного пропуску: з 18 лютого до 6 листопада. Чим темніша крапка, тим більше ви балакали.</p>
+    </div>
+  </section>
+
+  <section class="slide s-months" data-t="8500" data-bar="dark">
+    <div class="col">
+      <h2 class="h1 in">Січень був ваш</h2>
+      <div class="bars" id="months"></div>
+      <p class="body in" style="--d:2.2s">Рекорд року: <strong>10 січня</strong>. За одну добу 1&nbsp;579 повідомлень.</p>
+    </div>
+  </section>
+
+  <section class="slide s-clock" data-t="8500" data-bar="dark">
+    <div class="col center">
+      <h2 class="h2 in">Ваша година пік</h2>
+      <div class="clock"><svg id="clock" viewBox="-100 -100 200 200" aria-hidden="true"></svg><p class="clock-mid in" style="--d:1.2s">23:00</p></div>
+      <p class="body in" style="--d:1.8s">О цій годині прилетіло 6&nbsp;268 повідомлень. А ще <strong>5&nbsp;748</strong> ви написали після опівночі, замість спать.</p>
+    </div>
+  </section>
+
+  <section class="slide s-quiz" data-t="0" data-bar="light" id="quiz">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="col center">
+      <p class="lead in">Вгадай</p>
+      <h2 class="h1 in" style="--d:.15s">Хто частіше першим пише «добрий ранок»?</h2>
+      <div class="answers in" style="--d:.5s">
+        <button type="button" data-a="K">Віка</button>
+        <button type="button" data-a="V">Рома</button>
+      </div>
+      <div class="reveal" id="quizOut" aria-live="polite">
+        <p class="h2" id="quizMsg"></p>
+        <div class="duel"><span style="--w:100%" class="v"><em>Рома</em><b>170 днів</b></span><span style="--w:32%" class="k"><em>Віка</em><b>55</b></span></div>
+        <p class="body">Зате останнє слово за день частіше за Вікою: 189 вечорів проти 160.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s-words" data-t="9500" data-bar="light">
+    <div class="col">
+      <h2 class="h1 in">Топ-5<br>ваших слів</h2>
+      <ol class="top">
+        <li style="--d:.5s"><b>1</b><span>сильно</span><em>1&nbsp;569</em></li>
+        <li style="--d:.75s"><b>2</b><span>надобраніч</span><em>423</em></li>
+        <li style="--d:1s"><b>3</b><span>добрий ранок</span><em>360</em></li>
+        <li style="--d:1.25s"><b>4</b><span>люблю тебе</span><em>280</em></li>
+        <li style="--d:1.5s"><b>5</b><span>маладєц</span><em>277</em></li>
+      </ol>
+      <p class="body in" style="--d:2.4s">Рахували з усіма «спокойної ночки» і «маладец». Ще 106&nbsp;разів прозвучало «котік». А от чому «сильно» на першому місці…</p>
+    </div>
+  </section>
+
+  <section class="slide s-battle" data-t="11500" data-bar="dark">
+    <div class="flood v" id="floodV" aria-hidden="true"></div>
+    <div class="flood k" id="floodK" aria-hidden="true"></div>
+    <div class="col center battle-col">
+      <div class="card c1"><p class="small">26 листопада, 23:30:37</p><p class="h2">Рома пише «сильно» 360&nbsp;разів</p></div>
+      <div class="card c2"><p class="small">23:31:02</p><p class="h2">Віка відповідає. 1&nbsp;080&nbsp;разів</p><p class="body">Минуло 25&nbsp;секунд. Рахунок 3:1, перемога за Вікою.</p></div>
+    </div>
+  </section>
+
+  <section class="slide s-love" data-t="9500" data-bar="light">
+    <div class="col center">
+      <h2 class="h1 in">280&nbsp;разів<br>«люблю тебе»</h2>
+      <svg class="heart" id="heart" viewBox="0 0 200 184" role="img" aria-label="Серце з 280 сердечок: 178 від Роми, 102 від Віки"></svg>
+      <p class="legend in" style="--d:1.8s"><span class="lv">Рома 178</span><span class="lk">Віка 102</span></p>
+      <p class="body in" style="--d:2.4s">Перше за рік написав Рома: 3 січня о 21:25. А «і я тебе» Віка відповіла ще 83 рази.</p>
+    </div>
+  </section>
+
+  <section class="slide s-rounds" data-t="8500" data-bar="light">
+    <div class="cloud" id="cloud" aria-hidden="true"></div>
+    <div class="col center rounds-col">
+      <p class="giant num" data-count="1947">0</p>
+      <p class="h2 in" style="--d:.6s">кружечків</p>
+      <p class="body in" style="--d:1.6s">7 годин 44 хвилини ви просто дивились одне на одного. Віка зняла 1&nbsp;014, Рома 933.</p>
+    </div>
+  </section>
+
+  <section class="slide s-voice" data-t="9500" data-bar="dark">
+    <div class="wave" id="wave" aria-hidden="true"></div>
+    <div class="col">
+      <h2 class="h1 in">Більше доби<br>голосів</h2>
+      <p class="big in" style="--d:.5s">24&nbsp;год&nbsp;55&nbsp;хв</p>
+      <ul class="rows">
+        <li class="in" style="--d:1s"><span>Дзвінки</span><b>13&nbsp;год&nbsp;19&nbsp;хв</b></li>
+        <li class="in" style="--d:1.2s"><span>Кружечки</span><b>7&nbsp;год&nbsp;44&nbsp;хв</b></li>
+        <li class="in" style="--d:1.4s"><span>Голосові</span><b>3&nbsp;год&nbsp;51&nbsp;хв</b></li>
+      </ul>
+      <p class="body in" style="--d:2.2s">Найдовший дзвінок тривав 65&nbsp;хвилин, у ніч на 5 січня. А королева голосових у нас Віка: 523 проти 205.</p>
+    </div>
+  </section>
+
+  <section class="slide s-stick" data-t="8500" data-bar="light">
+    <div class="col">
+      <h2 class="h1 in">2&nbsp;588 стікерів</h2>
+      <div class="stick-grid">
+        <figure class="pop big-s" style="--d:.4s"><img src="assets/kittens.webp" alt="Кошенята цілуються" class="round-img"><figcaption><b>300</b> Рома, фаворит року</figcaption></figure>
+        <figure class="pop" style="--d:.7s"><img src="assets/dogkiss.webp" alt="Песик з поцілунками"><figcaption><b>196</b> Віка</figcaption></figure>
+        <figure class="pop" style="--d:.9s"><div class="lot" data-anim="marsh"></div><figcaption><b>183</b> Віка</figcaption></figure>
+        <figure class="pop" style="--d:1.1s"><img src="assets/sleepcats.webp" alt="Кошенята сплять" class="round-img"><figcaption><b>112</b> Рома</figcaption></figure>
+        <figure class="pop" style="--d:1.3s"><img src="assets/dogheart.webp" alt="Песик із серцем"><figcaption><b>96</b> Віка</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s-react" data-t="10500" data-bar="dark">
+    <div class="invaders" id="invaders" aria-hidden="true"></div>
+    <div class="col">
+      <h2 class="h1 in">Віка вірна собі</h2>
+      <p class="react-k in" style="--d:.3s"><span>👾</span><b class="num" data-count="2422">0</b></p>
+      <h2 class="h2 in" style="--d:1.6s">А Рома пройшов еволюцію</h2>
+      <div class="evo">
+        <figure class="pop" style="--d:2.1s"><div class="lot" data-anim="heart"></div><figcaption><b>936</b></figcaption></figure>
+        <figure class="pop" style="--d:2.7s"><div class="lot" data-anim="bunny"></div><figcaption><b>836</b></figcaption></figure>
+        <figure class="pop" style="--d:3.3s"><div class="lot emoji">❤️</div><figcaption><b>511</b></figcaption></figure>
+      </div>
+      <p class="body in" style="--d:3.9s">Спершу серце-хамелеон, потім заєць на тарілці. З листопада просто ❤️</p>
+    </div>
+  </section>
+
+  <section class="slide s-laugh" data-t="7500" data-bar="light">
+    <div class="lhalf v"><p class="laugh" id="laughV">АХПХАХП</p><p class="body in" style="--d:.8s">Так сміється Рома.<br>582 повідомлення</p></div>
+    <div class="lhalf k"><p class="laugh" id="laughK">ХВХВХХВ</p><p class="body in" style="--d:1.2s">А так Віка.<br>662 повідомлення</p></div>
+  </section>
+
+  <section class="slide s-shave" data-t="10500" data-bar="light">
+    <div class="col">
+      <h2 class="h1 in">Драма року: «побрийся»</h2>
+      <div class="chat">
+        <p class="date in" style="--d:.6s">17 червня</p>
+        <p class="msg k in" style="--d:1s">4 серпня годовщина, побрийся</p>
+        <p class="pin in" style="--d:1.7s">Віка закріпила це повідомлення</p>
+        <p class="date in" style="--d:2.8s">4 серпня</p>
+        <p class="msg k in" style="--d:3.3s">побрийся</p>
+        <p class="msg v in" style="--d:4.2s">побрився</p>
+        <p class="msg k in" style="--d:5.2s">я знаю</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide s-photos" data-t="15500" data-bar="light">
+    <h2 class="h2 in photo-title">Ваш рік у кадрах</h2>
+    <div class="deck" id="deck"></div>
+  </section>
+
+  <section class="slide s-type" data-t="9000" data-bar="dark">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="col center">
+      <p class="lead in">Ваш типаж пари</p>
+      <img class="type-img pop" style="--d:.4s" src="assets/sleepcats.webp" alt="">
+      <h2 class="h1 in" style="--d:.8s">Нічні котіки</h2>
+      <p class="body in" style="--d:1.4s">Прокидаєтесь ближче до ночі, цілуєтесь стікерами і не вмієте довго мовчати.</p>
+      <p class="fact in" style="--d:2s"><b>15&nbsp;секунд</b><span>типова пауза перед відповіддю</span></p>
+      <p class="fact in" style="--d:2.3s"><b>75%</b><span>відповідей прилітає за хвилину</span></p>
+    </div>
+  </section>
+
+  <section class="slide s-year" data-t="16000" data-bar="dark">
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="col center">
+      <p class="lead in">17 листопада</p>
+      <p class="flip" id="flip">23:59</p>
+      <div class="chat" id="yearChat">
+        <p class="msg k" data-at="2600">всьоравно тобі да на нашу годовшіну</p>
+        <p class="msg v" data-at="3900">Хеппі нью єр</p>
+        <p class="msg v" data-at="4700">Не всьоравно</p>
+        <p class="msg v" data-at="5500">Вітаю</p>
+        <p class="msg v" data-at="6100">Нас!</p>
+        <p class="msg v" data-at="6800">УРААААА</p>
+        <p class="msg v" data-at="8000">рівно 00:00</p>
+        <p class="msg v" data-at="8800">я успів</p>
+      </div>
+      <p class="h2 year-end" id="yearEnd">Рік разом. І він успів</p>
+    </div>
+  </section>
+
+  <section class="slide s-final" data-t="0" data-bar="light">
+    <div class="col center">
+      <article class="sum pop" style="--d:.1s">
+        <img src="assets/p11.jpg" alt="Рома і Віка серед вогників">
+        <h2>Рома і Віка</h2>
+        <dl>
+          <div><dt>повідомлень</dt><dd>43&nbsp;181</dd></div>
+          <div><dt>днів підряд</dt><dd>262</dd></div>
+          <div><dt>кружечків</dt><dd>1&nbsp;947</dd></div>
+          <div><dt>«люблю тебе»</dt><dd>280</dd></div>
+          <div><dt>разом у голосі</dt><dd>24&nbsp;год&nbsp;55&nbsp;хв</dd></div>
+          <div><dt>слово року</dt><dd>сильно</dd></div>
+        </dl>
+      </article>
+      <p class="h2 in final-line" style="--d:.7s">люблю тебе сильно сильно</p>
+      <div class="final-btns in" style="--d:1s">
+        <button class="cta" id="save" type="button">Зберегти картку</button>
+        <button class="cta ghost" id="again" type="button">Ще раз</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<header id="hud" hidden>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+  <div class="hud-row">
+    <button type="button" id="pause" aria-label="Пауза"><svg viewBox="0 0 24 24"><path class="i-pause" d="M7 5h3.5v14H7zM13.500 5H17v14h-3.500z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+    <button type="button" id="sound" aria-label="Звук"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="i-on" d="M15 8.500a5 5 0 010 7M17.500 6a8.500 8.500 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="i-off" d="M15.500 9.500l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<div id="rotate"><p>Поверни телефон вертикально</p></div>
+
+<script src="assets/lottie.js"></script>
+<script src="assets/anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
